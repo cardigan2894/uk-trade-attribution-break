@@ -1,0 +1,17 @@
+id: trade-2021-us-exports-vs-uk-imports
+publisher: US Census Bureau and ONS via UN Comtrade
+constraint: continuity
+grade: conventional
+direction: includes
+relation: not_below
+source_note: "US-reported exports to the UK (FOB) against UK-reported imports from the US (CIF), 2021. The convention requires the CIF side to be the larger."
+parts:
+  - value: 59691072219
+    locator: {doc: "683c2b054a0a", row: "uk_imports_us_2021 cifvalue"}
+total:
+  - value: 61430610436
+    locator: {doc: "67a91604fa63", row: "us_exports_uk_2021 fobvalue"}
+tolerance:
+  kind: declared-elsewhere
+  value: 0.0
+  declared: ""

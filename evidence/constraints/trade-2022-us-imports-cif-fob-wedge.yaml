@@ -1,0 +1,17 @@
+id: trade-2022-us-imports-cif-fob-wedge
+publisher: US Census Bureau via UN Comtrade
+constraint: continuity
+grade: conventional
+direction: includes
+relation: not_below
+source_note: "The one row that carries both valuations: US imports from the UK 2022 reports CIF 64,745,551,328 and FOB 63,357,944,124. CIF must not fall below FOB."
+parts:
+  - value: 64745551328
+    locator: {doc: "6ee93964572d", row: "cifvalue"}
+total:
+  - value: 63357944124
+    locator: {doc: "6ee93964572d", row: "fobvalue"}
+tolerance:
+  kind: declared-elsewhere
+  value: 0.0
+  declared: ""

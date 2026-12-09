@@ -1,0 +1,17 @@
+id: trade-2022-residual-ex-fuel-gold
+publisher: derived from UN Comtrade rows
+constraint: continuity
+grade: claimed
+direction: includes
+relation: not_below
+source_note: "TOTAL minus HS 27 and HS 71, 2022: UK-reported imports from the US (CIF) against US-reported exports to the UK (FOB)."
+parts:
+  - value: 60198688595
+    locator: {doc: "95341c867b59", row: "derived: TOTAL 96,873,764,488 - HS27 27,713,776,938 - HS71 8,961,298,955"}
+total:
+  - value: 46533925307
+    locator: {doc: "3aab317c7e84", row: "derived: TOTAL 77,261,013,672 - HS27 20,235,992,567 - HS71 10,491,095,798"}
+tolerance:
+  kind: declared-elsewhere
+  value: 0.0
+  declared: ""

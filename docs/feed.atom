@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>UK imports from the Netherlands: one series reports a 55% break that the record does not declare</title>
+  <link href="https://cardigan2894.github.io/uk-trade-attribution-break/"/>
+  <updated>2026-12-09T00:00:00Z</updated>
+  <id>urn:uuid:uk-nl-origin-dispatch</id>
+  <entry>
+    <title>UK imports from the Netherlands: one series reports a 55% break that the record does not declare</title>
+    <link href="https://cardigan2894.github.io/uk-trade-attribution-break/"/>
+    <id>urn:uuid:uk-nl-origin-dispatch</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>UN Comtrade and ONS disagree by 55% on UK imports from the Netherlands from 2022. Country of origin versus country of dispatch, and a database that cannot tell you which it uses. Evidence: 203 hashed documents, 11 archived captures, runnable reproduction.</summary>
+  </entry>
+</feed>

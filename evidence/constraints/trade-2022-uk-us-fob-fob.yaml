@@ -1,0 +1,17 @@
+id: trade-2022-uk-us-fob-fob
+publisher: UN Comtrade / ONS / US Census Bureau
+constraint: continuity
+grade: conventional
+direction: includes
+relation: equal_within
+source_note: "Exports are valued FOB and imports CIF by the source's own field naming. Comparing like with like (FOB against FOB) for UK-reported exports to the US and US-reported imports from the UK, 2022."
+parts:
+  - value: 63980870678
+    locator: {doc: "50a33baba117", row: "uk_exports_us_2022 fobvalue"}
+total:
+  - value: 63357944124
+    locator: {doc: "6ee93964572d", row: "us_imports_uk_2022 fobvalue"}
+tolerance:
+  kind: rounding
+  value: 0.0
+  declared: ""

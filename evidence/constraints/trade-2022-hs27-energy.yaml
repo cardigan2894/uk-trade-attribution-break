@@ -1,0 +1,17 @@
+id: trade-2022-hs27-energy
+publisher: US Census Bureau and ONS via UN Comtrade
+constraint: continuity
+grade: conventional
+direction: includes
+relation: not_below
+source_note: "HS 27 mineral fuels, 2022: UK-reported imports from the US (CIF) against US-reported exports to the UK (FOB)."
+parts:
+  - value: 27713776938
+    locator: {doc: "068883ccb24c", row: "hs27_uk_imports_us_2022"}
+total:
+  - value: 20235992567
+    locator: {doc: "4b373f388bf1", row: "hs27_us_exports_uk_2022"}
+tolerance:
+  kind: declared-elsewhere
+  value: 0.0
+  declared: ""

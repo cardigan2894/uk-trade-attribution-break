@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cardigan2894.github.io/uk-trade-attribution-break/sitemap.xml

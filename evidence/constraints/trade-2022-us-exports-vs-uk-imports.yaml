@@ -1,0 +1,17 @@
+id: trade-2022-us-exports-vs-uk-imports
+publisher: US Census Bureau and ONS via UN Comtrade
+constraint: continuity
+grade: conventional
+direction: includes
+relation: not_below
+source_note: "US-reported exports to the UK (FOB) against UK-reported imports from the US (CIF), 2022."
+parts:
+  - value: 96873764488
+    locator: {doc: "95341c867b59", row: "uk_imports_us_2022 cifvalue"}
+total:
+  - value: 77261013672
+    locator: {doc: "3aab317c7e84", row: "us_exports_uk_2022 fobvalue"}
+tolerance:
+  kind: declared-elsewhere
+  value: 0.0
+  declared: ""

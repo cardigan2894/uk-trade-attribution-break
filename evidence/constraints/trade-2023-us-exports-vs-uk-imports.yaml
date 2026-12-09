@@ -1,0 +1,17 @@
+id: trade-2023-us-exports-vs-uk-imports
+publisher: US Census Bureau and ONS via UN Comtrade
+constraint: continuity
+grade: conventional
+direction: includes
+relation: not_below
+source_note: "US-reported exports to the UK (FOB) against UK-reported imports from the US (CIF), 2023."
+parts:
+  - value: 94925884758
+    locator: {doc: "dc5bb0f638d1", row: "uk_imports_us_2023 cifvalue"}
+total:
+  - value: 74054013691
+    locator: {doc: "71002992216c", row: "us_exports_uk_2023 fobvalue"}
+tolerance:
+  kind: declared-elsewhere
+  value: 0.0
+  declared: ""
