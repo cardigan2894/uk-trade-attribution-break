@@ -1,5 +1,7 @@
 # UK–Netherlands trade: a 55% break the record does not declare
 
+**Published: DOI [10.5281/zenodo.25026040](https://doi.org/10.5281/zenodo.25026040)**
+
 **A data note on one defect in a published trade series.** UK goods imports from the Netherlands, measured
 by two official publications, diverge by a factor of 2.5 from 2022 onward. Both are correct: they count the
 same goods under different country attributions — **country of origin** and **country of dispatch** — and
